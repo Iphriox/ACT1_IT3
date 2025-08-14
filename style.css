@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    background-image: url(yessir.gif);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+}
+
+img {
+   width: 300px;
+   height: auto;
+   display: block;
+   margin: 10px auto;
+   border: 5px solid black; 
+   background-color: rgb(89, 75, 95);
+}
+
+h1 {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 275%;
+    color: black;
+}
+
+h2 {
+    font-family: "Pixelify Sans", sans-serif;
+    color: black;
+    font-size: 250;
+}
+
+p {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 200%;
+    margin-bottom: 10px;
+    color: black;
+}
+
+li {
+    font-family: "Pixelify Sans", sans-serif;
+    color: black;
+    text-align: center;
+    font-size: 150%;
+}
